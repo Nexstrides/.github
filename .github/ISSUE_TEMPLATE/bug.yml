@@ -1,0 +1,31 @@
+name: Bug report
+description: Something isn't working as expected
+labels: ["bug", "needs triage"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See the error
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and environment
+      placeholder: e.g. v1.4.0 on Windows 11, or Chrome 131 on macOS
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or logs
+      description: Paste error messages or drag screenshots here. Remove any passwords or personal data first.
