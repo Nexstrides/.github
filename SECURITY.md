@@ -2,7 +2,7 @@
 
 Please report security problems privately. **Do not open a public issue.**
 
-Email **it@nexstrides.org** with:
+Email **admin@nexstrides.com** with:
 
 - which product is affected (website, AOChat, Cherrion, Team Huddle) and its version
 - what the problem is and what an attacker could do with it
