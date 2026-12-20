@@ -8,4 +8,4 @@
 | **Cherrion** | Encrypted notes, passwords and 2FA codes, on the web and Windows | [App](https://cherrion.nexstrides.org) · [Code](https://github.com/Nexstrides/cherrion) |
 | **AOChat** | All your chats and mail in one Windows app | [Site](https://aochat.nexstrides.org) · [Code](https://github.com/Nexstrides/aochat) |
 
-🌐 [nexstrides.org](https://nexstrides.org) · ✉️ it@nexstrides.org
+🌐 [nexstrides.org](https://nexstrides.org) · ✉️ admin@nexstrides.com
